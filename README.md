@@ -1,5 +1,7 @@
 # Calculator — Python OOP
 
+>⭐ If you like this project, consider giving it a star — it really helps and motivates me to build more!
+
 A desktop calculator built with Python using Object-Oriented Programming principles.
 
 ## 📌 Project Description
